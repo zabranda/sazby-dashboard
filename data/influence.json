@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-21T23:21:23.444775+00:00",
+  "computed_at": "2026-12-22T21:45:26.145225+00:00",
   "method": "Pearsonova korelace a OLS beta ze změn, ne z hladin. Denní a týdenní řady používají týdenní změny od ledna 2024, inflace měsíční změny. Okno je celé překrytí s řadou 3Y IRS, tedy zhruba poslední necelé tři roky. Silný vliv je |korelace| alespoň 0,45, střední od 0,25, jinak slabý. U měsíčních řad je jistota nižší. Přenos do sazby hypotéky je 62,5 % u kladného součtu (střed pásma 60–65 %) a 40 % u záporného.",
   "irs_approximate": true,
   "pass_through_up": 0.625,
@@ -12,10 +12,10 @@
       "kind": "step",
       "last_date": "2026-11-06",
       "fresh": false,
-      "n": 153,
+      "n": 154,
       "corr": -0.087,
       "r2": 0.008,
-      "beta": -0.1071,
+      "beta": -0.1062,
       "impact_bp": -1.1,
       "verdict": "slabý",
       "confidence": "týdenní změny",
@@ -23,10 +23,6 @@
       "change_1m": 0.0,
       "implied_irs_bp": -0.0,
       "rolling": [
-        {
-          "date": "2025-08-08",
-          "corr": -0.082
-        },
         {
           "date": "2025-08-15",
           "corr": -0.089
@@ -182,6 +178,10 @@
         {
           "date": "2026-12-18",
           "corr": -0.47
+        },
+        {
+          "date": "2026-12-22",
+          "corr": -0.486
         }
       ]
     },
@@ -221,23 +221,19 @@
       "impact_per": 0.1,
       "impact_name": "+0,10 Kč",
       "kind": "daily",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "fresh": true,
-      "n": 153,
-      "corr": -0.073,
-      "r2": 0.005,
-      "beta": -0.0918,
+      "n": 154,
+      "corr": -0.076,
+      "r2": 0.006,
+      "beta": -0.0946,
       "impact_bp": -0.9,
       "verdict": "slabý",
       "confidence": "týdenní změny",
       "sign": -1,
-      "change_1m": 0.02,
-      "implied_irs_bp": -0.2,
+      "change_1m": -0.035,
+      "implied_irs_bp": 0.3,
       "rolling": [
-        {
-          "date": "2026-03-21",
-          "corr": 0.204
-        },
         {
           "date": "2026-03-28",
           "corr": 0.21
@@ -393,6 +389,10 @@
         {
           "date": "2026-12-18",
           "corr": -0.141
+        },
+        {
+          "date": "2026-12-22",
+          "corr": -0.141
         }
       ]
     },
@@ -401,17 +401,17 @@
       "impact_per": 0.1,
       "impact_name": "+10 bp",
       "kind": "daily",
-      "last_date": "2026-12-14",
+      "last_date": "2026-12-15",
       "fresh": true,
       "n": 153,
       "corr": 0.024,
       "r2": 0.001,
-      "beta": 0.0479,
+      "beta": 0.0475,
       "impact_bp": 0.5,
       "verdict": "slabý",
       "confidence": "týdenní změny",
       "sign": 1,
-      "change_1m": 0.01,
+      "change_1m": 0.0,
       "implied_irs_bp": 0.0,
       "rolling": [
         {
@@ -581,12 +581,12 @@
       "impact_per": 0.1,
       "impact_name": "+10 bp",
       "kind": "step",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "fresh": true,
-      "n": 153,
-      "corr": -0.081,
-      "r2": 0.007,
-      "beta": -0.1496,
+      "n": 154,
+      "corr": -0.08,
+      "r2": 0.006,
+      "beta": -0.1486,
       "impact_bp": -1.5,
       "verdict": "slabý",
       "confidence": "týdenní změny",
@@ -594,10 +594,6 @@
       "change_1m": 0.0,
       "implied_irs_bp": -0.0,
       "rolling": [
-        {
-          "date": "2025-09-13",
-          "corr": -0.069
-        },
         {
           "date": "2025-09-20",
           "corr": -0.051
@@ -753,6 +749,10 @@
         {
           "date": "2026-12-18",
           "corr": -0.174
+        },
+        {
+          "date": "2026-12-22",
+          "corr": -0.187
         }
       ]
     },
@@ -780,23 +780,19 @@
       "impact_per": 0.1,
       "impact_name": "+10 bp",
       "kind": "daily",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "fresh": true,
-      "n": 153,
+      "n": 154,
       "corr": 0.488,
       "r2": 0.238,
-      "beta": 0.6516,
+      "beta": 0.6521,
       "impact_bp": 6.5,
       "verdict": "silný",
       "confidence": "týdenní změny",
       "sign": 1,
-      "change_1m": -0.1165,
-      "implied_irs_bp": -7.6,
+      "change_1m": -0.0494,
+      "implied_irs_bp": -3.2,
       "rolling": [
-        {
-          "date": "2026-03-21",
-          "corr": 0.748
-        },
         {
           "date": "2026-03-28",
           "corr": 0.752
@@ -952,6 +948,10 @@
         {
           "date": "2026-12-18",
           "corr": 0.691
+        },
+        {
+          "date": "2026-12-22",
+          "corr": 0.676
         }
       ]
     },
@@ -960,12 +960,12 @@
       "impact_per": 0.1,
       "impact_name": "+10 bp",
       "kind": "step",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "fresh": true,
-      "n": 153,
-      "corr": -0.081,
-      "r2": 0.007,
-      "beta": -0.1419,
+      "n": 154,
+      "corr": -0.08,
+      "r2": 0.006,
+      "beta": -0.1411,
       "impact_bp": -1.4,
       "verdict": "slabý",
       "confidence": "týdenní změny",
@@ -973,10 +973,6 @@
       "change_1m": 0.25,
       "implied_irs_bp": -3.5,
       "rolling": [
-        {
-          "date": "2025-12-13",
-          "corr": -0.401
-        },
         {
           "date": "2025-12-20",
           "corr": -0.372
@@ -1132,6 +1128,10 @@
         {
           "date": "2026-12-18",
           "corr": -0.223
+        },
+        {
+          "date": "2026-12-22",
+          "corr": -0.241
         }
       ]
     },
@@ -1159,23 +1159,19 @@
       "impact_per": 0.1,
       "impact_name": "+10 bp",
       "kind": "daily",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "fresh": true,
-      "n": 153,
-      "corr": 0.281,
-      "r2": 0.079,
-      "beta": 0.2684,
+      "n": 154,
+      "corr": 0.282,
+      "r2": 0.08,
+      "beta": 0.2694,
       "impact_bp": 2.7,
       "verdict": "střední",
       "confidence": "týdenní změny",
       "sign": 1,
-      "change_1m": 0.01,
-      "implied_irs_bp": 0.3,
+      "change_1m": 0.23,
+      "implied_irs_bp": 6.2,
       "rolling": [
-        {
-          "date": "2026-03-21",
-          "corr": 0.538
-        },
         {
           "date": "2026-03-28",
           "corr": 0.533
@@ -1331,6 +1327,10 @@
         {
           "date": "2026-12-18",
           "corr": 0.469
+        },
+        {
+          "date": "2026-12-22",
+          "corr": 0.448
         }
       ]
     },
@@ -1339,23 +1339,19 @@
       "impact_per": 0.1,
       "impact_name": "+10 bp",
       "kind": "daily",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "fresh": true,
-      "n": 153,
-      "corr": 0.321,
+      "n": 154,
+      "corr": 0.322,
       "r2": 0.103,
-      "beta": 0.3212,
+      "beta": 0.3221,
       "impact_bp": 3.2,
       "verdict": "střední",
       "confidence": "týdenní změny",
       "sign": 1,
-      "change_1m": -0.09,
-      "implied_irs_bp": -2.9,
+      "change_1m": 0.1,
+      "implied_irs_bp": 3.2,
       "rolling": [
-        {
-          "date": "2026-03-21",
-          "corr": 0.578
-        },
         {
           "date": "2026-03-28",
           "corr": 0.584
@@ -1511,6 +1507,10 @@
         {
           "date": "2026-12-18",
           "corr": 0.439
+        },
+        {
+          "date": "2026-12-22",
+          "corr": 0.422
         }
       ]
     },
@@ -1519,7 +1519,7 @@
       "impact_per": 0.01,
       "impact_name": "+0,01",
       "kind": "daily",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-18",
       "fresh": true,
       "n": 153,
       "corr": -0.26,
@@ -1529,7 +1529,7 @@
       "verdict": "střední",
       "confidence": "týdenní změny",
       "sign": -1,
-      "change_1m": -0.0274,
+      "change_1m": -0.0275,
       "implied_irs_bp": 8.4,
       "rolling": [
         {
@@ -1898,7 +1898,7 @@
       "ust_10y",
       "ust_2y"
     ],
-    "sum_irs_bp": -18.9,
-    "sum_bank_bp": -7.6
+    "sum_irs_bp": -2.5,
+    "sum_bank_bp": -1.0
   }
 }
