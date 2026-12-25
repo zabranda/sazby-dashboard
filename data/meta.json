@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:45:36.096362+00:00",
+  "updated_at": "2026-12-25T21:45:08.319897+00:00",
   "series": {
     "irs": {
       "ok": true,
@@ -13,7 +13,7 @@
       "auto": true,
       "quality": "official",
       "detail": "",
-      "changed": true
+      "changed": false
     },
     "cnb_fx": {
       "ok": true,
@@ -68,15 +68,16 @@
     },
     "hicp_ea": {
       "ok": true,
-      "refreshed": false,
-      "error": "Eurostat HICP se nepodařilo stáhnout",
+      "refreshed": true,
+      "error": null,
       "rows": 36,
       "last_date": "2025-12-31",
       "last_value": "2",
       "source_label": "Eurostat, HICP eurozóna, meziročně",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/prc_hicp_manr/M.RCH_A.CP00.EA?format=SDMX-CSV&startPeriod=2023-01",
       "auto": true,
-      "quality": "official"
+      "quality": "official",
+      "changed": false
     },
     "eur_2y": {
       "ok": true,
@@ -89,7 +90,7 @@
       "source_url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
       "auto": true,
       "quality": "official",
-      "changed": true
+      "changed": false
     },
     "ecb_deposit": {
       "ok": true,
@@ -115,7 +116,7 @@
       "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
       "auto": true,
       "quality": "official",
-      "changed": true
+      "changed": false
     },
     "ust": {
       "ok": true,
@@ -149,7 +150,7 @@
       "refreshed": true,
       "error": null,
       "rows": 21,
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-25",
       "last_value": "4.25",
       "source_label": "FRED DFEDTARU",
       "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
