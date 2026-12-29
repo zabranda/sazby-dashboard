@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-25T21:45:08.319897+00:00",
+  "updated_at": "2026-12-29T00:50:45.554514+00:00",
   "series": {
     "irs": {
       "ok": true,
       "refreshed": true,
       "error": null,
-      "rows": 204,
-      "last_date": "2026-12-24",
-      "last_value": "4.59",
+      "rows": 205,
+      "last_date": "2026-12-25",
+      "last_value": "4.5905",
       "source_label": "Patria, střed nákup/prodej",
       "source_url": "https://www.patria.cz/kurzy/historie/sazby.html",
       "auto": true,
       "quality": "official",
       "detail": "",
-      "changed": false
+      "changed": true
     },
     "cnb_fx": {
       "ok": true,
       "refreshed": true,
       "error": null,
-      "rows": 999,
-      "last_date": "2026-12-23",
-      "last_value": "24.47",
+      "rows": 1000,
+      "last_date": "2026-12-28",
+      "last_value": "24.52",
       "source_label": "ČNB, denní fixing",
       "source_url": "https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/vybrane.txt",
       "auto": true,
       "quality": "official",
-      "changed": false
+      "changed": true
     },
     "cnb_repo": {
       "ok": true,
@@ -45,14 +45,14 @@
       "ok": true,
       "refreshed": true,
       "error": null,
-      "rows": 993,
-      "last_date": "2026-12-16",
-      "last_value": "4.1",
+      "rows": 994,
+      "last_date": "2026-12-17",
+      "last_value": "4.11",
       "source_label": "ČNB, PRIBOR 3M",
       "source_url": "https://www.cnb.cz/cs/financni-trhy/penezni-trh/pribor/fixing-urokovych-sazeb-na-mezibankovnim-trhu-depozit-pribor/rok.txt?year=2026",
       "auto": true,
       "quality": "official",
-      "changed": false
+      "changed": true
     },
     "cz_cpi": {
       "ok": true,
@@ -83,53 +83,53 @@
       "ok": true,
       "refreshed": true,
       "error": null,
-      "rows": 1016,
-      "last_date": "2026-12-23",
-      "last_value": "3.026665",
+      "rows": 1017,
+      "last_date": "2026-12-24",
+      "last_value": "3.022015",
       "source_label": "ECB, 2Y spot sazba AAA výnosové křivky eurozóny",
       "source_url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
       "auto": true,
       "quality": "official",
-      "changed": false
+      "changed": true
     },
     "ecb_deposit": {
       "ok": true,
       "refreshed": true,
       "error": null,
-      "rows": 22,
-      "last_date": "2026-12-23",
+      "rows": 23,
+      "last_date": "2026-12-28",
       "last_value": "2.75",
       "source_label": "FRED ECBDFR, depozitní sazba ECB",
       "source_url": "https://fred.stlouisfed.org/series/ECBDFR",
       "auto": true,
       "quality": "official",
-      "changed": false
+      "changed": true
     },
     "eurusd": {
       "ok": true,
       "refreshed": true,
       "error": null,
-      "rows": 996,
-      "last_date": "2026-12-24",
-      "last_value": "1.0695",
+      "rows": 997,
+      "last_date": "2026-12-28",
+      "last_value": "1.0677",
       "source_label": "FRED DEXUSEU, USD za 1 EUR; dny po posledním FRED doplněny z ECB",
       "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
       "auto": true,
       "quality": "official",
-      "changed": false
+      "changed": true
     },
     "ust": {
       "ok": true,
       "refreshed": true,
       "error": null,
-      "rows": 993,
-      "last_date": "2026-12-22",
+      "rows": 995,
+      "last_date": "2026-12-24",
       "last_value": "4.85",
       "source_label": "FRED DGS2 a DGS10",
       "source_url": "https://fred.stlouisfed.org/series/DGS2",
       "auto": true,
       "quality": "official",
-      "changed": false,
+      "changed": true,
       "also": "ust_10y"
     },
     "us_cpi": {
@@ -150,7 +150,7 @@
       "refreshed": true,
       "error": null,
       "rows": 21,
-      "last_date": "2026-12-25",
+      "last_date": "2026-12-28",
       "last_value": "4.25",
       "source_label": "FRED DFEDTARU",
       "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",

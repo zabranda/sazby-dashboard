@@ -991,7 +991,8 @@ date,value,quality,source
 2026-12-16,1.0674,official,fred-DEXUSEU
 2026-12-17,1.0713,official,fred-DEXUSEU
 2026-12-18,1.0693,official,fred-DEXUSEU
-2026-12-21,1.0707,official,ecb-eurusd
-2026-12-22,1.069,official,ecb-eurusd
-2026-12-23,1.0678,official,ecb-eurusd
-2026-12-24,1.0695,official,ecb-eurusd
+2026-12-21,1.0695,official,fred-DEXUSEU
+2026-12-22,1.0703,official,fred-DEXUSEU
+2026-12-23,1.0673,official,fred-DEXUSEU
+2026-12-24,1.0711,official,fred-DEXUSEU
+2026-12-28,1.0677,official,ecb-eurusd
